@@ -1,0 +1,200 @@
+﻿rama,edad_primer_uso,edad_primer_uso_calidad,b6_veces_vida,b6_veces_vida_calidad,b6a_tiempo_entre_usos,c9_ultimos_6m,c9_ultimos_6m_calidad,c10_ultimos_3m,c10_ultimos_3m_calidad,c11_ultimo_mes,c11_ultimo_mes_calidad,c_consistente_temporal
+B,33.0,exacto,3.0,exacto,1-6 meses,,,,,,,
+C,16.0,exacto,,,,2.0,exacto,1.0,exacto,1.0,exacto,1.0
+B,19.0,exacto,10.0,estimado_descripcion,1-6 meses,,,,,,,
+C,25.0,exacto,,,,1.0,exacto,1.0,exacto,0.0,exacto,1.0
+C,18.0,exacto,,,,5.0,exacto,2.0,exacto,2.0,exacto,1.0
+B,33.0,exacto,3.0,exacto,Variable / no determinado,,,,,,,
+C,27.0,exacto,,,,1.0,exacto,0.0,exacto,0.0,exacto,1.0
+C,30.0,exacto,,,,7.0,exacto,3.0,exacto,1.0,exacto,1.0
+C,26.0,exacto,,,,3.0,exacto,2.0,exacto,0.0,exacto,1.0
+B,55.0,exacto,1.0,exacto,Uso único (no hubo un segundo uso),,,,,,,
+,,,,,,,,,,,,
+C,28.0,exacto,,,,0.0,exacto,0.0,exacto,0.0,exacto,1.0
+C,24.0,exacto,,,,3.0,exacto,2.0,exacto,0.0,exacto,1.0
+C,33.0,exacto,,,,5.0,exacto,3.0,exacto,2.0,exacto,1.0
+,,,,,,,,,,,,
+B,23.0,exacto,20.0,censurado_inferior,Variable / no determinado,,,,,,,
+C,18.0,exacto,,,,1.0,exacto,0.0,exacto,0.0,exacto,1.0
+C,31.0,exacto,,,,90.0,estimado_descripcion,30.0,exacto,10.0,exacto,1.0
+C,48.0,exacto,,,,2.0,exacto,1.0,exacto,0.0,exacto,1.0
+B,24.0,exacto,3.0,exacto,2-5 años,,,,,,,
+C,25.0,exacto,,,,3.0,exacto,1.0,exacto,1.0,exacto,1.0
+B,35.0,exacto,2.0,exacto,1-6 meses,,,,,,,
+,,,,,,,,,,,,
+C,24.0,exacto,,,,150.0,estimado_descripcion,,ambiguo,,ambiguo,
+,,,,,,,,,,,,
+B,23.0,exacto,1.0,exacto,Uso único (no hubo un segundo uso),,,,,,,
+C,41.0,exacto,,,,2.0,exacto,1.0,exacto,1.0,exacto,1.0
+B,16.0,exacto,5.0,exacto,1-2 años,,,,,,,
+B,24.0,exacto,7.5,estimado_rango,Variable / no determinado,,,,,,,
+C,27.0,exacto,,,,3.0,exacto,2.0,exacto,1.0,exacto,1.0
+C,40.0,exacto,,,,4.0,exacto,4.0,exacto,1.0,exacto,1.0
+C,42.0,exacto,,,,0.0,exacto,0.0,exacto,0.0,exacto,1.0
+C,21.0,exacto,,,,2.0,censurado_inferior,2.0,exacto,1.0,exacto,1.0
+C,21.0,exacto,,,,4.0,exacto,2.0,exacto,1.0,exacto,1.0
+C,26.0,exacto,,,,1.0,exacto,0.0,exacto,,ambiguo,
+B,20.0,exacto,1.0,exacto,Uso único (no hubo un segundo uso),,,,,,,
+C,16.0,exacto,,,,,ambiguo,1.0,exacto,0.0,exacto,
+C,47.0,exacto,,,,10.0,exacto,4.0,exacto,0.0,exacto,1.0
+C,20.0,exacto,,,,2.0,exacto,2.0,exacto,2.0,exacto,1.0
+C,29.0,exacto,,,,1.0,exacto,0.0,exacto,0.0,exacto,1.0
+C,18.0,exacto,,,,1.0,exacto,0.0,exacto,0.0,exacto,1.0
+B,23.0,exacto,4.0,exacto,1-2 años,,,,,,,
+C,20.0,exacto,,,,5.0,exacto,5.0,exacto,2.0,exacto,1.0
+B,35.0,exacto,1.0,exacto,Uso único (no hubo un segundo uso),,,,,,,
+C,23.0,exacto,,,,4.0,exacto,2.0,exacto,1.0,exacto,1.0
+,,,,,,,,,,,,
+C,38.0,exacto,,,,2.0,estimado_descripcion,3.0,exacto,0.0,exacto,0.0
+B,36.0,exacto,1.0,exacto,6-12 meses,,,,,,,
+C,24.0,exacto,,,,1.0,exacto,0.0,exacto,0.0,exacto,1.0
+B,36.0,exacto,1.0,exacto,Uso único (no hubo un segundo uso),,,,,,,
+C,25.0,exacto,,,,1.0,exacto,0.0,exacto,0.0,exacto,1.0
+B,39.0,exacto,1.0,exacto,Uso único (no hubo un segundo uso),,,,,,,
+C,25.0,exacto,,,,0.0,exacto,0.0,exacto,0.0,exacto,1.0
+,,,,,,,,,,,,
+C,26.0,exacto,,,,1.0,exacto,1.0,exacto,0.0,exacto,1.0
+C,30.0,exacto,,,,20.0,exacto,5.0,exacto,2.0,exacto,1.0
+B,25.0,exacto,5.0,exacto,1-2 años,,,,,,,
+C,32.0,exacto,,,,38.0,estimado_descripcion,0.0,exacto,0.0,exacto,1.0
+B,24.0,exacto,7.0,exacto,1-2 años,,,,,,,
+B,40.0,exacto,,ambiguo,Variable / no determinado,,,,,,,
+B,19.0,exacto,1.0,exacto,Uso único (no hubo un segundo uso),,,,,,,
+C,36.0,exacto,,,,0.0,exacto,0.0,exacto,0.0,exacto,1.0
+B,28.0,exacto,1.0,exacto,Días / semanas,,,,,,,
+C,20.0,exacto,,,,2.0,exacto,2.0,exacto,1.0,exacto,1.0
+B,35.0,exacto,5.0,estimado_descripcion,6-12 meses,,,,,,,
+B,23.0,exacto,3.0,exacto,1-2 años,,,,,,,
+B,24.0,exacto,1.0,exacto,Uso único (no hubo un segundo uso),,,,,,,
+B,17.0,exacto,11.0,estimado_rango,Variable / no determinado,,,,,,,
+B,6.0,exacto,1.0,exacto,Uso único (no hubo un segundo uso),,,,,,,
+,,,,,,,,,,,,
+B,17.0,exacto,7.0,exacto,Más de 5 años,,,,,,,
+C,39.0,exacto,,,,6.0,exacto,3.0,exacto,1.0,exacto,1.0
+C,24.0,exacto,,,,25.0,exacto,25.0,exacto,0.0,exacto,1.0
+B,18.0,exacto,2.0,exacto,1-6 meses,,,,,,,
+C,18.0,exacto,,,,3.0,exacto,1.0,exacto,0.0,exacto,1.0
+B,29.0,exacto,2.0,exacto,1-6 meses,,,,,,,
+C,30.0,estimado_rango,,,,,ambiguo,14.0,estimado_descripcion,,ambiguo,
+C,35.0,exacto,,,,2.0,exacto,1.0,exacto,0.0,exacto,1.0
+B,20.0,exacto,2.0,exacto,1-2 años,,,,,,,
+B,17.0,exacto,2.0,exacto,2-5 años,,,,,,,
+B,20.0,exacto,1.0,exacto,Uso único (no hubo un segundo uso),,,,,,,
+,,,,,,,,,,,,
+C,23.0,exacto,,,,3.0,exacto,2.0,exacto,0.0,exacto,1.0
+B,24.0,exacto,2.0,exacto,2-5 años,,,,,,,
+,,,,,,,,,,,,
+C,25.0,exacto,,,,,ambiguo,0.0,exacto,0.0,exacto,
+C,41.0,exacto,,,,2.0,exacto,1.0,exacto,0.0,exacto,1.0
+C,79.0,exacto,,,,180.0,estimado_descripcion,90.0,estimado_descripcion,30.0,estimado_descripcion,1.0
+C,40.0,exacto,,,,20.0,exacto,15.0,exacto,5.0,exacto,1.0
+C,29.0,exacto,,,,1.0,exacto,1.0,exacto,0.0,exacto,1.0
+C,22.0,exacto,,,,1.0,exacto,1.0,exacto,1.0,exacto,1.0
+C,34.0,exacto,,,,1.0,exacto,0.0,exacto,0.0,exacto,1.0
+C,25.0,exacto,,,,1.0,exacto,0.0,exacto,0.0,exacto,1.0
+,,,,,,,,,,,,
+C,40.0,exacto,,,,10.0,censurado_inferior,6.0,exacto,3.0,exacto,1.0
+C,24.0,exacto,,,,2.0,exacto,1.0,exacto,0.0,exacto,1.0
+B,33.0,exacto,1.0,exacto,Uso único (no hubo un segundo uso),,,,,,,
+C,32.0,exacto,,,,3.0,exacto,2.0,exacto,1.0,exacto,1.0
+C,18.0,exacto,,,,6.0,exacto,3.0,exacto,2.0,exacto,1.0
+C,18.0,exacto,,,,1.0,exacto,0.0,exacto,0.0,exacto,1.0
+C,30.0,exacto,,,,1.0,exacto,0.0,exacto,0.0,exacto,1.0
+C,44.0,exacto,,,,1.0,exacto,0.0,exacto,0.0,exacto,1.0
+,,,,,,,,,,,,
+C,31.0,exacto,,,,2.0,exacto,2.0,exacto,1.0,exacto,1.0
+C,31.0,exacto,,,,,ambiguo,,ambiguo,0.0,exacto,
+C,47.0,exacto,,,,1.0,exacto,0.0,exacto,0.0,exacto,1.0
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+C,41.0,exacto,,,,1.0,exacto,0.0,exacto,0.0,exacto,1.0
+B,17.0,exacto,1.0,exacto,Uso único (no hubo un segundo uso),,,,,,,
+C,28.0,exacto,,,,1.0,exacto,0.0,exacto,0.0,exacto,1.0
+C,34.0,exacto,,,,2.0,exacto,1.0,exacto,1.0,exacto,1.0
+C,16.0,exacto,,,,1.0,exacto,1.0,exacto,1.0,exacto,1.0
+B,32.0,exacto,1.0,exacto,Uso único (no hubo un segundo uso),,,,,,,
+C,40.0,exacto,,,,1.0,exacto,0.0,exacto,0.0,exacto,1.0
+B,19.0,exacto,4.5,estimado_rango,Más de 5 años,,,,,,,
+B,43.0,exacto,4.0,exacto,6-12 meses,,,,,,,
+C,29.0,exacto,,,,0.0,exacto,0.0,exacto,0.0,exacto,1.0
+,,,,,,,,,,,,
+C,35.0,exacto,,,,4.0,exacto,1.0,exacto,0.0,exacto,1.0
+C,38.0,exacto,,,,4.0,exacto,2.0,exacto,1.0,exacto,1.0
+C,35.0,exacto,,,,1.0,exacto,0.0,exacto,0.0,exacto,1.0
+C,32.0,exacto,,,,6.0,exacto,6.0,exacto,1.0,exacto,1.0
+C,20.0,exacto,,,,1.0,exacto,0.0,exacto,0.0,exacto,1.0
+C,39.0,exacto,,,,1.0,exacto,1.0,exacto,1.0,exacto,1.0
+C,24.0,exacto,,,,0.0,exacto,0.0,exacto,0.0,exacto,1.0
+C,20.0,exacto,,,,1.0,estimado_descripcion,75.0,estimado_descripcion,30.0,estimado_descripcion,0.0
+B,18.0,exacto,12.5,estimado_rango,1-2 años,,,,,,,
+B,21.0,exacto,6.0,exacto,6-12 meses,,,,,,,
+B,37.0,exacto,3.0,exacto,6-12 meses,,,,,,,
+C,39.0,exacto,,,,1.0,exacto,0.0,exacto,0.0,exacto,1.0
+C,33.0,exacto,,,,1.0,exacto,1.0,exacto,0.0,exacto,1.0
+C,60.0,exacto,,,,1.0,exacto,1.0,exacto,0.0,exacto,1.0
+C,34.0,exacto,,,,1.0,exacto,1.0,exacto,1.0,exacto,1.0
+C,20.0,exacto,,,,2.0,exacto,1.0,exacto,1.0,exacto,1.0
+,,,,,,,,,,,,
+C,39.0,exacto,,,,1.0,exacto,1.0,exacto,1.0,exacto,1.0
+C,25.0,exacto,,,,2.0,exacto,2.0,exacto,1.0,exacto,1.0
+,,,,,,,,,,,,
+C,26.0,exacto,,,,11.0,estimado_descripcion,6.0,estimado_descripcion,3.0,estimado_descripcion,1.0
+C,34.0,exacto,,,,3.0,exacto,2.0,exacto,1.0,exacto,1.0
+C,21.0,exacto,,,,150.0,estimado_descripcion,75.0,estimado_descripcion,25.0,estimado_descripcion,1.0
+C,64.0,exacto,,,,1.0,exacto,0.0,exacto,0.0,exacto,1.0
+C,47.0,exacto,,,,0.0,exacto,0.0,exacto,1.0,exacto,0.0
+B,20.0,exacto,12.5,estimado_rango,2-5 años,,,,,,,
+,,,,,,,,,,,,
+C,20.0,exacto,,,,5.0,exacto,3.0,exacto,1.0,exacto,1.0
+C,43.0,exacto,,,,1.0,exacto,1.0,exacto,0.0,exacto,1.0
+C,29.0,exacto,,,,1.0,exacto,1.0,exacto,0.0,exacto,1.0
+C,48.0,exacto,,,,3.0,exacto,2.0,exacto,1.0,exacto,1.0
+C,43.0,exacto,,,,3.0,exacto,1.0,exacto,0.0,exacto,1.0
+C,37.0,exacto,,,,1.0,exacto,1.0,exacto,0.0,exacto,1.0
+C,42.0,exacto,,,,1.0,exacto,0.0,exacto,0.0,exacto,1.0
+B,33.0,exacto,1.0,exacto,Uso único (no hubo un segundo uso),,,,,,,
+C,32.0,exacto,,,,1.0,exacto,1.0,exacto,0.0,exacto,1.0
+C,32.0,exacto,,,,5.0,exacto,2.0,exacto,0.0,exacto,1.0
+C,47.0,exacto,,,,1.0,exacto,1.0,exacto,0.0,exacto,1.0
+C,27.0,exacto,,,,1.0,exacto,0.0,exacto,0.0,exacto,1.0
+C,47.0,exacto,,,,1.0,exacto,1.0,exacto,0.0,exacto,1.0
+,,,,,,,,,,,,
+C,26.0,exacto,,,,31.0,estimado_descripcion,11.0,estimado_rango,3.0,exacto,1.0
+C,29.0,exacto,,,,1.0,exacto,0.0,exacto,0.0,exacto,1.0
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+C,21.0,exacto,,,,1.0,exacto,1.0,exacto,0.0,exacto,1.0
+B,25.0,exacto,5.0,estimado_descripcion,6-12 meses,,,,,,,
+C,38.0,exacto,,,,1.0,exacto,0.0,exacto,0.0,exacto,1.0
+C,47.0,exacto,,,,2.0,exacto,2.0,exacto,0.0,exacto,1.0
+,,,,,,,,,,,,
+B,20.0,exacto,7.0,exacto,Variable / no determinado,,,,,,,
+,,,,,,,,,,,,
+B,20.0,exacto,6.0,exacto,Variable / no determinado,,,,,,,
+C,32.0,exacto,,,,30.0,estimado_descripcion,45.0,estimado_descripcion,15.0,estimado_descripcion,0.0
+,,,,,,,,,,,,
+C,18.0,exacto,,,,1.0,exacto,1.0,exacto,0.0,exacto,1.0
+B,20.0,exacto,2.0,exacto,1-2 años,,,,,,,
+C,17.0,exacto,,,,2.0,exacto,0.0,exacto,0.0,exacto,1.0
+B,17.0,exacto,3.0,exacto,1-2 años,,,,,,,
+B,22.0,exacto,10.0,censurado_inferior,1-6 meses,,,,,,,
+C,20.0,estimado_descripcion,,,,6.5,estimado_rango,3.0,estimado_descripcion,1.0,exacto,1.0
+C,22.0,exacto,,,,4.0,exacto,1.0,exacto,0.0,exacto,1.0
+,,,,,,,,,,,,
+B,15.0,exacto,20.0,censurado_inferior,Variable / no determinado,,,,,,,
+B,21.0,exacto,3.0,exacto,1-2 años,,,,,,,
+C,23.0,exacto,,,,0.0,exacto,0.0,exacto,0.0,exacto,1.0
+B,26.0,exacto,1.0,exacto,Uso único (no hubo un segundo uso),,,,,,,
+C,46.0,exacto,,,,2.0,exacto,0.0,exacto,0.0,exacto,1.0
+C,48.0,exacto,,,,30.0,exacto,15.0,exacto,7.0,exacto,1.0
+,,,,,,,,,,,,
+C,33.0,exacto,,,,1.0,exacto,1.0,exacto,1.0,exacto,1.0
+C,30.0,exacto,,,,1.0,exacto,0.0,exacto,0.0,exacto,1.0
+C,29.0,exacto,,,,1.0,exacto,1.0,exacto,0.0,exacto,1.0
+B,17.0,exacto,,ambiguo,Variable / no determinado,,,,,,,
+C,39.0,exacto,,,,6.0,exacto,3.0,exacto,1.0,exacto,1.0
+C,25.0,exacto,,,,1.0,exacto,0.0,exacto,0.0,exacto,1.0
+B,32.0,exacto,2.5,estimado_rango,1-6 meses,,,,,,,
+C,,ambiguo,,,,2.0,exacto,,ambiguo,,ambiguo,
+C,31.0,exacto,,,,4.0,exacto,3.0,exacto,2.0,exacto,1.0
+,,,,,,,,,,,,
